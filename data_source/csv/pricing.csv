@@ -1,0 +1,9 @@
+Product,Plan,Monthly Price (USD),Annual Price (USD),Max Users,Storage,Support
+NovaCloud,Starter,199,1990,10,100 GB,Email
+NovaCloud,Professional,599,5990,50,1 TB,Email + Chat
+NovaCloud,Enterprise,Custom,Custom,Unlimited,Unlimited,24/7 Dedicated
+NovaAnalytics,Basic,149,1490,5,50 GB,Email
+NovaAnalytics,Business,449,4490,25,500 GB,Email + Chat
+NovaAnalytics,Enterprise,Custom,Custom,Unlimited,Unlimited,24/7 Dedicated
+NovaSecure,Standard,299,2990,100,N/A,Email
+NovaSecure,Enterprise,Custom,Custom,Unlimited,N/A,24/7 Dedicated

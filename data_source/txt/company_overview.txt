@@ -1,0 +1,20 @@
+TechNova Inc. — Company Overview
+
+Founded in 2015, TechNova Inc. is a mid-sized technology company headquartered in Austin, Texas. The company specialises in enterprise software solutions, cloud infrastructure, and AI-powered analytics platforms.
+
+Products and Services:
+- NovaCloud: A scalable cloud hosting and DevOps platform used by over 2,000 enterprises globally.
+- NovaAnalytics: An AI-powered business intelligence suite that integrates with popular data warehouses.
+- NovaSecure: A zero-trust security product for hybrid cloud environments.
+
+Company Stats (FY 2024):
+- Revenue: $420 million
+- Employees: 3,200 worldwide
+- Offices: Austin TX, New York NY, London UK, Singapore
+
+Leadership:
+- CEO: Sarah Chen
+- CTO: Marcus Webb
+- CFO: Priya Nair
+
+Mission: "Empowering businesses through intelligent technology."

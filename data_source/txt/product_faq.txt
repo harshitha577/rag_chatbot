@@ -1,0 +1,19 @@
+TechNova Products — Frequently Asked Questions
+
+Q: What is NovaCloud?
+A: NovaCloud is TechNova's flagship cloud hosting and DevOps platform. It supports Kubernetes-native deployments, automated CI/CD pipelines, and 99.99% uptime SLA. Pricing starts at $199/month for small teams.
+
+Q: Does NovaCloud support multi-region deployments?
+A: Yes. NovaCloud operates in 12 global regions across North America, Europe, and Asia-Pacific. Multi-region replication is available on Enterprise plans.
+
+Q: What integrations does NovaAnalytics support?
+A: NovaAnalytics integrates natively with Snowflake, BigQuery, Redshift, Databricks, and all major BI tools including Tableau, Power BI, and Looker.
+
+Q: What is the SLA for NovaSecure?
+A: NovaSecure offers a 99.95% availability SLA. Critical security incidents are responded to within 15 minutes, 24/7.
+
+Q: How do I contact support?
+A: Enterprise customers can reach support at support@technova.io or call +1-800-TECHNOVA. Standard support hours are Monday–Friday, 9am–6pm CT.
+
+Q: Is there a free trial?
+A: All three products offer a 30-day free trial with no credit card required.
